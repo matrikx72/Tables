@@ -43,14 +43,14 @@ int main() {
     std::cout << "--- Light Rabin-Karp Substring Search ---" << std::endl;
 
     std::cout << "Enter the main string: ";
-    std::cin >> main_string;
+    std::getline(std::cin, main_string);
 
     std::cout << "\n--- Enter substrings to find (type 'exit' to quit) ---" << std::endl;
 
     while (true) 
     {
         std::cout << "> ";
-        std::cin >> sub_string;
+        std::getline(std::cin, sub_string);
 
         if (sub_string == "exit") 
         {
